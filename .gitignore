@@ -1,0 +1,4 @@
+.tmp-tool-results/
+*.aux
+*.log
+*.out
